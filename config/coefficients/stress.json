@@ -1,0 +1,19 @@
+{
+  "low": {
+    "modifier": 0,
+    "description": "Низкий стресс",
+    "years_impact": 0
+  },
+  "moderate": {
+    "modifier": -0.04,
+    "description": "Умеренный стресс",
+    "years_impact": -1.0,
+    "source": "APA - Stress and Health"
+  },
+  "high": {
+    "modifier": -0.08,
+    "description": "Высокий стресс",
+    "years_impact": -2.0,
+    "source": "CDC - Stress and Mortality"
+  }
+}

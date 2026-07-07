@@ -1,0 +1,20 @@
+{
+  "single": {
+    "modifier": -0.04,
+    "description": "Холост/Не замужем",
+    "years_impact": -1.2,
+    "source": "Framingham Heart Study - Marital Status"
+  },
+  "married": {
+    "modifier": 0.04,
+    "description": "Женат/Замужем",
+    "years_impact": 1.0,
+    "source": "Harvard Study - Marriage and Health"
+  },
+  "divorced": {
+    "modifier": -0.02,
+    "description": "Разведен/Разведена",
+    "years_impact": -0.5,
+    "source": "CDC - Marital Status and Mortality"
+  }
+}

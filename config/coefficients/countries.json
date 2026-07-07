@@ -1,0 +1,52 @@
+{
+  "RUS": {
+    "name": "Россия",
+    "male": { "value": 67.3, "year": 2024, "source": "Росстат" },
+    "female": { "value": 76.8, "year": 2024, "source": "Росстат" }
+  },
+  "BLR": {
+    "name": "Беларусь",
+    "male": { "value": 68.7, "year": 2021, "source": "World Bank Open Data" },
+    "female": { "value": 78.7, "year": 2021, "source": "World Bank Open Data" }
+  },
+  "KAZ": {
+    "name": "Казахстан",
+    "male": { "value": 68.4, "year": 2021, "source": "World Bank Open Data" },
+    "female": { "value": 76.2, "year": 2021, "source": "World Bank Open Data" }
+  },
+  "UKR": {
+    "name": "Украина",
+    "male": { "value": 64.8, "year": 2021, "source": "World Bank Open Data" },
+    "female": { "value": 74.8, "year": 2021, "source": "World Bank Open Data" }
+  },
+  "USA": {
+    "name": "США",
+    "male": { "value": 73.5, "year": 2021, "source": "World Bank Open Data" },
+    "female": { "value": 79.3, "year": 2021, "source": "World Bank Open Data" }
+  },
+  "DEU": {
+    "name": "Германия",
+    "male": { "value": 78.7, "year": 2021, "source": "World Bank Open Data" },
+    "female": { "value": 83.4, "year": 2021, "source": "World Bank Open Data" }
+  },
+  "FRA": {
+    "name": "Франция",
+    "male": { "value": 79.4, "year": 2021, "source": "World Bank Open Data" },
+    "female": { "value": 85.2, "year": 2021, "source": "World Bank Open Data" }
+  },
+  "GBR": {
+    "name": "Великобритания",
+    "male": { "value": 78.6, "year": 2021, "source": "World Bank Open Data" },
+    "female": { "value": 82.6, "year": 2021, "source": "World Bank Open Data" }
+  },
+  "CHN": {
+    "name": "Китай",
+    "male": { "value": 75.6, "year": 2021, "source": "World Bank Open Data" },
+    "female": { "value": 80.9, "year": 2021, "source": "World Bank Open Data" }
+  },
+  "JPN": {
+    "name": "Япония",
+    "male": { "value": 81.5, "year": 2021, "source": "World Bank Open Data" },
+    "female": { "value": 87.6, "year": 2021, "source": "World Bank Open Data" }
+  }
+}

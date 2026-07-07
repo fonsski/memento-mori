@@ -1,0 +1,19 @@
+{
+  "no_issues": {
+    "modifier": 0,
+    "description": "Нет наследственных заболеваний",
+    "years_impact": 0
+  },
+  "one_parent": {
+    "modifier": -0.06,
+    "description": "Один родитель умер до 60 лет",
+    "years_impact": -1.5,
+    "source": "Framingham Heart Study - Heredity"
+  },
+  "both_parents": {
+    "modifier": -0.12,
+    "description": "Оба родителя умерли до 60 лет",
+    "years_impact": -3.5,
+    "source": "Framingham Heart Study"
+  }
+}

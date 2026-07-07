@@ -1,0 +1,31 @@
+{
+  "poor": {
+    "modifier": -0.06,
+    "description": "Низкий доход",
+    "years_impact": -2.0,
+    "source": "CDC - Income and Health"
+  },
+  "lower_middle": {
+    "modifier": -0.02,
+    "description": "Ниже среднего",
+    "years_impact": -0.5,
+    "source": "WHO - Socioeconomic Status"
+  },
+  "middle": {
+    "modifier": 0,
+    "description": "Средний доход",
+    "years_impact": 0
+  },
+  "upper_middle": {
+    "modifier": 0.02,
+    "description": "Выше среднего",
+    "years_impact": 0.5,
+    "source": "Harvard Study - Income and Longevity"
+  },
+  "high": {
+    "modifier": 0.04,
+    "description": "Высокий доход",
+    "years_impact": 1.0,
+    "source": "CDC - Socioeconomic Factors"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "isolated": {
+    "modifier": -0.04,
+    "description": "Социально изолирован",
+    "years_impact": -1.5,
+    "source": "Harvard Study - Social Connections"
+  },
+  "low": {
+    "modifier": -0.02,
+    "description": "Низкая социальная активность",
+    "years_impact": -0.5,
+    "source": "CDC - Social Networks and Health"
+  },
+  "moderate": {
+    "modifier": 0,
+    "description": "Умеренная социальная активность",
+    "years_impact": 0
+  },
+  "high": {
+    "modifier": 0.03,
+    "description": "Высокая социальная активность",
+    "years_impact": 0.8,
+    "source": "Harvard Study - Longevity and Social Networks"
+  }
+}

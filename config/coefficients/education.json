@@ -1,0 +1,25 @@
+{
+  "primary": {
+    "modifier": -0.03,
+    "description": "Начальное образование",
+    "years_impact": -1.0,
+    "source": "CDC - Education and Health"
+  },
+  "secondary": {
+    "modifier": 0,
+    "description": "Среднее образование",
+    "years_impact": 0
+  },
+  "higher": {
+    "modifier": 0.02,
+    "description": "Высшее образование",
+    "years_impact": 0.5,
+    "source": "Harvard Study - Education and Longevity"
+  },
+  "advanced": {
+    "modifier": 0.04,
+    "description": "Постgraduate образование",
+    "years_impact": 1.0,
+    "source": "CDC - Education and Mortality"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "non_drinker": {
+    "modifier": 0,
+    "description": "Не употребляю алкоголь",
+    "years_impact": 0
+  },
+  "rare": {
+    "modifier": 0.02,
+    "description": "Редко (менее 1 раза в месяц)",
+    "years_impact": 0.2,
+    "source": "GBD 2016 - Alcohol and Health"
+  },
+  "moderate_monthly": {
+    "modifier": 0.01,
+    "description": "Несколько раз в месяц",
+    "years_impact": 0.1,
+    "source": "Lancet 2018"
+  },
+  "moderate_weekly": {
+    "modifier": -0.05,
+    "description": "Несколько раз в неделю",
+    "years_impact": -1.2,
+    "source": "CDC - Alcohol Consumption Guidelines"
+  },
+  "heavy_weekly": {
+    "modifier": -0.12,
+    "description": "Каждый день",
+    "years_impact": -3.5,
+    "source": "WHO - Alcohol and Health"
+  }
+}

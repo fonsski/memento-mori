@@ -1,0 +1,31 @@
+{
+  "office": {
+    "modifier": 0,
+    "description": "Офисная работа",
+    "years_impact": 0
+  },
+  "physical": {
+    "modifier": -0.05,
+    "description": "Физический труд",
+    "years_impact": -1.0,
+    "source": "CDC - Occupational Health"
+  },
+  "heavy_industry": {
+    "modifier": -0.10,
+    "description": "Тяжелое производство",
+    "years_impact": -2.0,
+    "source": "OSHA - Workplace Safety"
+  },
+  "hazardous": {
+    "modifier": -0.15,
+    "description": "Вредное производство",
+    "years_impact": -3.5,
+    "source": "WHO - Occupational Health Hazards"
+  },
+  "night_shifts": {
+    "modifier": -0.08,
+    "description": "Ночные смены",
+    "years_impact": -1.5,
+    "source": "Sleep Research Society - Shift Work Effects"
+  }
+}

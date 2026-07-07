@@ -1,0 +1,19 @@
+{
+  "no": {
+    "modifier": 0,
+    "description": "Нет гипертонии",
+    "years_impact": 0
+  },
+  "controlled": {
+    "modifier": -0.05,
+    "description": "Контролируется лекарствами (< 140/90)",
+    "years_impact": -1.2,
+    "source": "AHA Guidelines - Hypertension Management"
+  },
+  "uncontrolled": {
+    "modifier": -0.15,
+    "description": "Не контролируется (> 160/100)",
+    "years_impact": -4.5,
+    "source": "Framingham Heart Study - Hypertension"
+  }
+}

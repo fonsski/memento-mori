@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "laravel-serve",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "php artisan serve --host=127.0.0.1 --port=$PORT"],
+      "port": 8010,
+      "autoPort": true
+    }
+  ]
+}

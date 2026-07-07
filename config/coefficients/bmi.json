@@ -1,0 +1,37 @@
+{
+  "underweight": {
+    "modifier": -0.10,
+    "description": "Недостаточный вес (BMI < 18.5)",
+    "years_impact": -1.5,
+    "source": "Lancet 2016 - BMI and Mortality"
+  },
+  "normal": {
+    "modifier": 0,
+    "description": "Нормальный вес (BMI 18.5-24.9)",
+    "years_impact": 0
+  },
+  "overweight": {
+    "modifier": -0.08,
+    "description": "Избыточный вес (BMI 25-29.9)",
+    "years_impact": -1.5,
+    "source": "CDC - Overweight and Obesity"
+  },
+  "obese_class_1": {
+    "modifier": -0.15,
+    "description": "Ожирение I степени (BMI 30-34.9)",
+    "years_impact": -3.2,
+    "source": "WHO - Obesity and Health"
+  },
+  "obese_class_2": {
+    "modifier": -0.22,
+    "description": "Ожирение II степени (BMI 35-39.9)",
+    "years_impact": -5.0,
+    "source": "Framingham Heart Study"
+  },
+  "obese_class_3": {
+    "modifier": -0.25,
+    "description": "Ожирение III степени (BMI ≥ 40)",
+    "years_impact": -7.0,
+    "source": "Lancet 2016"
+  }
+}

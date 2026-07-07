@@ -1,0 +1,19 @@
+{
+  "no": {
+    "modifier": 0,
+    "description": "Нет диабета",
+    "years_impact": 0
+  },
+  "controlled": {
+    "modifier": -0.06,
+    "description": "Контролируется (HbA1c < 7)",
+    "years_impact": -1.5,
+    "source": "CDC - Diabetes and Health"
+  },
+  "uncontrolled": {
+    "modifier": -0.12,
+    "description": "Не контролируется (HbA1c > 8)",
+    "years_impact": -4.0,
+    "source": "Framingham Heart Study - Diabetes"
+  }
+}

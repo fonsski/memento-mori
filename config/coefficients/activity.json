@@ -1,0 +1,26 @@
+{
+  "sedentary": {
+    "modifier": -0.12,
+    "description": "Отсутствует",
+    "years_impact": -2.8,
+    "source": "AHA Guidelines - Physical Activity"
+  },
+  "light": {
+    "modifier": -0.04,
+    "description": "Прогулки",
+    "years_impact": -0.8,
+    "source": "Framingham Heart Study"
+  },
+  "moderate": {
+    "modifier": 0.05,
+    "description": "Спорт 1-2 раза в неделю",
+    "years_impact": 1.2,
+    "source": "WHO - Physical Activity Guidelines"
+  },
+  "regular": {
+    "modifier": 0.10,
+    "description": "Спорт 3+ раз в неделю",
+    "years_impact": 2.5,
+    "source": "Lancet 2016 - Physical Activity and Longevity"
+  }
+}

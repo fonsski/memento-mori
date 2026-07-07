@@ -1,0 +1,19 @@
+{
+  "unhealthy": {
+    "modifier": -0.08,
+    "description": "Нездоровое (фаст-фуд, сладкое)",
+    "years_impact": -2.0,
+    "source": "Lancet 2019 - Diet and Health"
+  },
+  "mixed": {
+    "modifier": 0,
+    "description": "Смешанное питание",
+    "years_impact": 0
+  },
+  "healthy": {
+    "modifier": 0.05,
+    "description": "Здоровое (овощи, фрукты)",
+    "years_impact": 1.5,
+    "source": "PREDIMED Study - Mediterranean Diet"
+  }
+}

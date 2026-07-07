@@ -1,0 +1,81 @@
+{
+  "sources": [
+    {
+      "id": "lancet_2015",
+      "title": "Global Burden of Disease Study 2015 - Smoking",
+      "authors": "GBD 2015 Tobacco Collaborators",
+      "year": 2015,
+      "journal": "The Lancet",
+      "doi": "10.1016/S0140-6736(16)31570-X",
+      "pubmed_id": "27733281",
+      "reliability": "Very High",
+      "url": "https://www.thelancet.com/"
+    },
+    {
+      "id": "framingham_heredity",
+      "title": "Framingham Heart Study - Hereditary Factors",
+      "authors": "Framingham Heart Study",
+      "year": 1948,
+      "journal": "Multiple",
+      "doi": "N/A",
+      "pubmed_id": "Multiple",
+      "reliability": "Very High",
+      "url": "https://www.framinghamheartstudy.org/"
+    },
+    {
+      "id": "predimed",
+      "title": "PREDIMED Study - Mediterranean Diet",
+      "authors": "Estruch et al.",
+      "year": 2013,
+      "journal": "New England Journal of Medicine",
+      "doi": "10.1056/NEJMoa1200303",
+      "pubmed_id": "23432189",
+      "reliability": "Very High",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23432189/"
+    },
+    {
+      "id": "gbd_2016",
+      "title": "Global Burden of Disease Study 2016 - Risk Factors",
+      "authors": "GBD 2016 Risk Factors Collaborators",
+      "year": 2016,
+      "journal": "The Lancet",
+      "doi": "10.1016/S0140-6736(17)32129-3",
+      "pubmed_id": "28919119",
+      "reliability": "Very High",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28919119/"
+    },
+    {
+      "id": "cdc_physical_activity",
+      "title": "Physical Activity and Health Guidelines",
+      "authors": "CDC",
+      "year": 2018,
+      "journal": "CDC Guidelines",
+      "doi": "N/A",
+      "pubmed_id": "N/A",
+      "reliability": "High",
+      "url": "https://www.cdc.gov/"
+    },
+    {
+      "id": "omskstat_2024",
+      "title": "Life Expectancy in Omsk Region 2024",
+      "authors": "Omskstat",
+      "year": 2024,
+      "journal": "Omskstat",
+      "doi": "N/A",
+      "pubmed_id": "N/A",
+      "reliability": "High",
+      "url": "https://omskstat.gks.ru/"
+    },
+    {
+      "id": "rosstat_2024",
+      "title": "Life Expectancy in Russia 2024",
+      "authors": "Rosstat",
+      "year": 2024,
+      "journal": "Rosstat",
+      "doi": "N/A",
+      "pubmed_id": "N/A",
+      "reliability": "High",
+      "url": "https://rosstat.gov.ru/"
+    }
+  ]
+}

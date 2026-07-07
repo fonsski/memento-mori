@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan tinker '--execute= *)",
+      "Bash(curl -s -m 5 -o /dev/null -w \"HTTP %{http_code}\\\\n\" \"https://api.worldbank.org/v2/country/RUS/indicator/SP.DYN.LE00.MA.IN?format=json&per_page=5\")",
+      "Bash(php -r \"var_dump\\(class_exists\\('Illuminate\\\\Support\\\\Facades\\\\Http'\\)\\);\")",
+      "Bash(php artisan *)",
+      "Bash(mkdir -p /home/fon/projects/web/memento-mori/.claude)",
+      "Bash(curl -s -m 3 http://127.0.0.1:8000/ -o /dev/null -w \"HTTP %{http_code}\\\\n\")",
+      "Bash(ls -la /home/fon/.claude/projects/ 2>&1 | grep -i memento)",
+      "Bash(flutter --version)",
+      "Bash(git config *)",
+      "Bash(flutter create *)",
+      "Bash(git init *)",
+      "Bash(git branch *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(flutter analyze *)",
+      "Bash(curl -sI --max-time 5 https://fonts.google.com)",
+      "Bash(echo \"exit:$?\")",
+      "Bash(curl -s --max-time 10 \"https://api.github.com/repos/google/fonts/contents/ofl/inter\")",
+      "Bash(curl -s --max-time 10 \"https://api.github.com/repos/google/fonts/contents/ofl/ptserif\")",
+      "Bash(curl -s --max-time 10 \"https://api.github.com/repos/google/fonts/contents/ofl/jetbrainsmono\")",
+      "Bash(curl -sL --max-time 20 -o \"assets/fonts/inter/Inter.ttf\" \"https://raw.githubusercontent.com/google/fonts/main/ofl/inter/Inter%5Bopsz%2Cwght%5D.ttf\")",
+      "Bash(curl -sL --max-time 20 -o \"assets/fonts/inter/OFL.txt\" \"https://raw.githubusercontent.com/google/fonts/main/ofl/inter/OFL.txt\")",
+      "Bash(curl -sL --max-time 20 -o \"assets/fonts/pt_serif/PTSerif-Regular.ttf\" \"https://raw.githubusercontent.com/google/fonts/main/ofl/ptserif/PT_Serif-Web-Regular.ttf\")",
+      "Bash(curl -sL --max-time 20 -o \"assets/fonts/pt_serif/PTSerif-Bold.ttf\" \"https://raw.githubusercontent.com/google/fonts/main/ofl/ptserif/PT_Serif-Web-Bold.ttf\")",
+      "Bash(curl -sL --max-time 20 -o \"assets/fonts/pt_serif/PTSerif-Italic.ttf\" \"https://raw.githubusercontent.com/google/fonts/main/ofl/ptserif/PT_Serif-Web-Italic.ttf\")",
+      "Bash(flutter pub *)",
+      "Bash(flutter test *)",
+      "Bash(flutter doctor *)"
+    ]
+  }
+}

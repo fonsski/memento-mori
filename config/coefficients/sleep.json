@@ -1,0 +1,38 @@
+{
+  "_5_hours": {
+    "modifier": -0.25,
+    "description": "5 часов и менее",
+    "years_impact": -5.0,
+    "source": "Sleep Research Society - Sleep Duration"
+  },
+  "_6_hours": {
+    "modifier": -0.15,
+    "description": "6 часов",
+    "years_impact": -2.5,
+    "source": "CDC - Sleep and Health"
+  },
+  "_7_hours": {
+    "modifier": 0.03,
+    "description": "7 часов (оптимально)",
+    "years_impact": 0.8,
+    "source": "Sleep Foundation - Recommended Sleep Duration"
+  },
+  "_8_hours": {
+    "modifier": 0,
+    "description": "8 часов",
+    "years_impact": 0,
+    "source": "Framingham Heart Study"
+  },
+  "_9_hours": {
+    "modifier": -0.05,
+    "description": "9 часов",
+    "years_impact": -1.0,
+    "source": "Sleep Research Society - Oversleeping"
+  },
+  "_10_plus_hours": {
+    "modifier": -0.15,
+    "description": "10+ часов",
+    "years_impact": -2.5,
+    "source": "Lancet 2015 - Sleep Duration and Mortality"
+  }
+}
